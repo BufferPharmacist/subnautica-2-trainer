@@ -1,0 +1,15 @@
+subnautica-2-trainer
+infinite-health
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+subnautica-2
+subnautica-2-windows
+subnautica-2-tool
+subnautica-2-save-editor
+subnautica-2-config-editor
+subnautica
+trainer
+subnautica-2-windows-tool

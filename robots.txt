@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bufferpharmacist.github.io/subnautica-2-trainer/sitemap.xml
